@@ -1,0 +1,22 @@
+METTRE EN LIGNE
+Déposer tout le contenu de ce dossier dans public_html (Hostinger > Gestionnaire de fichiers).
+
+FICHIERS
+index.html              page d'accueil
+beyond-the-frame.html, tatouage.html, rise-of-harlem.html, maison-pousse.html
+                        pages de projet, à dupliquer pour chaque nouveau projet
+affiches.html, photographie.html, motion-design.html
+                        pages galerie
+css/style.css           couleurs, polices, mise en page (couleurs tout en haut)
+js/script.js            menu mobile et bibliothèque de projets
+img/  fonts/            images et polices
+
+AJOUTER UNE PAGE PROJET
+1. Dupliquer tatouage.html, le renommer (ex. mon-projet.html), changer textes et images.
+2. Dans index.html, chercher la fiche voulue (ex. id="fiche-affiches") et y mettre
+   <a href="mon-projet.html">Voir le projet</a>
+3. Pour changer une couverture, remplacer img/couverture-....webp (format A4 portrait, 900 x 1273 px)
+
+AJOUTER UNE PHOTO OU UNE AFFICHE
+Copier un bloc <figure> ... </figure>, changer les noms d'images et mettre dans --r
+la largeur divisée par la hauteur (ex. 1.5 pour une photo 3000 x 2000).

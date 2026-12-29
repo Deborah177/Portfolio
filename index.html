@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deborah Pszonak, portfolio</title>
+<meta name="claude:search" content="Portfolio de création numérique sur fond noir avec dégradés pastel et rubans dessinés. Présentation, parcours, compétences, et une bibliothèque de projets dont on ouvre les livres au clic.">
+<meta name="description" content="Portfolio de Deborah Pszonak, étudiante en BUT MMI au Puy-en-Velay : graphisme, communication, audiovisuel et développement web.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <nav class="menu" aria-label="Menu principal">
+    <a class="nom degrade" href="#haut">DEBORAH PSZONAK</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="liens">Menu</button>
+    <div class="liens" id="liens">
+      <a href="#haut" aria-current="page"><span class="degrade">Accueil</span></a>
+      <a href="#a-propos"><span class="degrade">A propos</span></a>
+      <a href="#projets"><span class="degrade">Projets</span></a>
+    </div>
+    <a class="bouton" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="ouverture">
+    <img class="fond" src="img/fond.webp" alt="">
+    <h1 class="contenu"><img src="img/titre.webp" width="705" height="423" alt="Portfolio, Deborah Pszonak, création numérique"></h1>
+  </section>
+
+  <div class="bandeau" aria-hidden="true"><div class="defile">Qui suis-je ?      -      Quelles sont mes compétences ?      -      Mes projets      -      Mes contacts      -      Qui suis-je ?      -      Quelles sont mes compétences ?      -      Mes projets      -      Mes contacts      -      Qui suis-je ?      -      Quelles sont mes compétences ?      -      Mes projets      -      Mes contacts      -      Qui suis-je ?      -      Quelles sont mes compétences ?      -      Mes projets      -      Mes contacts      -      </div></div>
+
+  <div class="presentation contenu">
+    <section id="a-propos">
+      <h2 class="titre degrade">A propos de moi :</h2>
+      <p class="intro">Bienvenue ! Je m’appelle Déborah, j’ai 20 ans et je suis actuellement en troisième année d’un BUT Métiers du multimédia et de l’internet (MMI) au Puy-en-Velay. Je suis passionnée par le graphisme mais je m’intéresse aussi à tout ce qui est communication, audiovisuel et développement web. Au cours de ces deux dernières années, j’ai pu apprendre différentes compétences dans ces quatre domaines afin de pouvoir mettre en avant ma créativité à travers différents supports numériques.</p>
+    </section>
+    <section id="parcours">
+      <h2 class="titre degrade">Mon parcours :</h2>
+      <ol class="parcours">
+        <li><strong>2021 - 2024</strong>Baccalauréat Général, spécialité mathématiques et physique-chimie</li>
+        <li><strong>2024 - 2027</strong>Bachelor Universitaire Technologique Métiers du Multimédia et de l’Internet</li>
+        <li><strong>2026</strong>Réalisation d’un stage de 10 semaines avec pour mission de réaliser la communication interne de la Maison Nazareth au Puy-en-Velay (affiches explicatives, vidéos…)</li>
+      </ol>
+    </section>
+  </div>
+
+  <section class="competences" id="competences">
+    <img class="fond" src="img/fond.webp" alt="">
+    <h2 class="titre contour" data-titre="Mes compétences"><span class="degrade">Mes compétences</span></h2>
+    <div class="cartes contenu">
+      <article class="carte" style="--c:var(--mauve)">
+        <h3>Communication</h3>
+        <p>Création d’une stratégie de communication et de ses différents supports</p>
+      </article>
+      <article class="carte" style="--c:var(--bleu)">
+        <h3>Graphisme</h3>
+        <p>Capacité de créer des identités visuelles et des supports numériques tels que des flyers, logos, etc.</p>
+        <div class="outils"><img src="img/photoshop.png" alt="Photoshop"><img src="img/indesign.png" alt="InDesign"><img src="img/illustrator.png" alt="Illustrator"></div>
+      </article>
+      <article class="carte" style="--c:var(--vert)">
+        <h3>Audiovisuel</h3>
+        <p>Réalisation et montage de vidéos ainsi que de motion design</p>
+        <div class="outils"><img src="img/premiere.png" alt="Premiere Pro"><img src="img/aftereffects.png" alt="After Effects"></div>
+      </article>
+      <article class="carte" style="--c:var(--violet)">
+        <h3 class="long">Développement web</h3>
+        <p>Création de site web simple en code (html et css) et création de site web sur Wordpress</p>
+        <div class="outils"><img src="img/figma.png" alt="Figma"><img src="img/wordpress.svg" alt="WordPress"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="projets contenu" id="projets">
+    <h2 class="titre degrade">Mes projets :</h2>
+    <div class="etagere">
+      <div class="livres" role="tablist" aria-label="Projets">
+        <button class="livre" role="tab" id="livre-affiches" aria-controls="fiche-affiches" aria-selected="false" aria-label="Affiches" tabindex="-1" style="--c:#e33712;--t:56"><span class="dos">Affiches</span><span class="face"><img src="img/couverture-affiches.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-photographie" aria-controls="fiche-photographie" aria-selected="false" aria-label="Photographie" tabindex="-1" style="--c:#104a57;--t:46"><span class="dos">Photographie</span><span class="face"><img src="img/couverture-photographie.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-mapping" aria-controls="fiche-mapping" aria-selected="false" aria-label="Mapping" tabindex="-1" style="--c:#704710;--t:56"><span class="dos">Mapping</span><span class="face"><img src="img/couverture-mapping.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-maison-pousse" aria-controls="fiche-maison-pousse" aria-selected="false" aria-label="Maison Pousse" tabindex="-1" style="--c:#5a7133;--t:38"><span class="dos">Maison Pousse</span><span class="face"><img src="img/couverture-maison-pousse.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-tatouage" aria-controls="fiche-tatouage" aria-selected="false" aria-label="Tatouage" tabindex="-1" style="--c:#2b1b0a;--t:48"><span class="dos">Tatouage</span><span class="face"><img src="img/couverture-tatouage.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-motion-design" aria-controls="fiche-motion-design" aria-selected="false" aria-label="Motion Design" tabindex="-1" style="--c:#a795c7;--t:42"><span class="dos">Motion Design</span><span class="face"><img src="img/couverture-motion-design.webp" alt=""></span></button>
+        <button class="livre" role="tab" id="livre-beyond" aria-controls="fiche-beyond" aria-selected="true" aria-label="Beyond the Frame" style="--c:#133f8f;--t:33"><span class="dos">Beyond the Frame</span><span class="face"><img src="img/couverture-beyond.webp" alt=""></span></button>
+      </div>
+      <div>
+        <div class="fiche" role="tabpanel" id="fiche-affiches" aria-labelledby="livre-affiches" hidden>
+          <h3>Affiches</h3>
+          <p>Création d’affiches pour apprendre à utiliser des logiciels tels qu’Illustrator et Photoshop et leurs différentes fonctionnalités</p>
+          <a href="affiches.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-photographie" aria-labelledby="livre-photographie" hidden>
+          <h3>Photographie</h3>
+          <p>Les photos que je m’amuse à prendre durant mon temps libre</p>
+          <a href="photographie.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-mapping" aria-labelledby="livre-mapping" hidden>
+          <h3>Rise of Harlem</h3>
+          <p>Création d’un mapping sur le thème de l’architecture de Harlem</p>
+          <a href="rise-of-harlem.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-maison-pousse" aria-labelledby="livre-maison-pousse" hidden>
+          <h3>Maison Pousse</h3>
+          <p>Création d’une identité visuelle pour un atelier de cuisine fictif</p>
+          <a href="maison-pousse.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-tatouage" aria-labelledby="livre-tatouage" hidden>
+          <h3>Tatouage</h3>
+          <p>Concept d’un tatouage commun</p>
+          <a href="tatouage.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-motion-design" aria-labelledby="livre-motion-design" hidden>
+          <h3>Motion Design</h3>
+          <p>Création de courtes vidéos personnelles pour apprendre à utiliser After Effects</p>
+          <a href="motion-design.html">Voir le projet</a>
+        </div>
+        <div class="fiche" role="tabpanel" id="fiche-beyond" aria-labelledby="livre-beyond">
+          <h3>Beyond the Frame</h3>
+          <p>Découvrez l’envers du décor du métier d’architecte d’intérieur à travers notre émission TV</p>
+          <a href="beyond-the-frame.html">Voir le projet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="bandeau" aria-hidden="true"><div class="defile">CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      CONTACT      -      </div></div>
+  <div class="contact contenu">
+    <a href="tel:+33760308482"><img src="img/icone-telephone.png" alt=""><span class="degrade">07 60 30 84 82</span></a>
+    <a href="mailto:deborah.pszonak@gmail.com"><img src="img/icone-mail.png" alt=""><span class="degrade">deborah.pszonak@gmail.com</span></a>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
