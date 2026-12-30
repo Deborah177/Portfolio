@@ -137,7 +137,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit}
 /* ---------- Galeries : --r = largeur / hauteur de l'image, chaque ligne s'aligne toute seule ---------- */
 .galerie{--h:calc(255 * var(--u));display:flex;flex-wrap:wrap;gap:calc(24 * var(--u));margin-top:calc(40 * var(--u))}
 .galerie.grande{--h:calc(360 * var(--u));margin-top:calc(12 * var(--u))}
-.galerie.affiches{--h:calc(540 * var(--u));margin:calc(50 * var(--u)) 0 calc(80 * var(--u))}
+.galerie.affiches{--h:calc(440 * var(--u));margin:calc(50 * var(--u)) 0 calc(80 * var(--u))}
 .galerie figure{flex:var(--r) 1 calc(var(--r) * var(--h));margin:0}
 .galerie a,.demarche a{display:block;overflow:hidden;border-radius:var(--rayon);cursor:zoom-in}
 .galerie img{width:100%;transition:transform .5s}
